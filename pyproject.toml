@@ -1,0 +1,22 @@
+[project]
+name = "injectionlab"
+version = "0.1.0"
+description = "A sandboxed testbed for measuring prompt-injection attacks and defences on tool-using AI agents"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["injectionlab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
